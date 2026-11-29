@@ -1,25 +1,25 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 3779
+**Total de unidades vendidas:** 3799
 
-**Valor total vendido:** R$ 27832.72
+**Valor total vendido:** R$ 27991.12
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 942 | R$ 4062.83 |
+| DOCES | 944 | R$ 4066.01 |
 | BEBIDA NÃO ALCÓLICA | 942 | R$ 9107.47 |
-| BEBIDA ALCÓLICA | 783 | R$ 4896.25 |
-| MERCEARIA | 465 | R$ 3876.50 |
-| SALGADOS E SNACKS | 197 | R$ 1321.98 |
+| BEBIDA ALCÓLICA | 785 | R$ 4938.23 |
+| MERCEARIA | 471 | R$ 3911.34 |
+| SALGADOS E SNACKS | 202 | R$ 1357.93 |
 | FRIOS E CONGELADOS | 107 | R$ 1391.07 |
-| HIGIENE E LIMPEZA | 96 | R$ 1006.32 |
+| HIGIENE E LIMPEZA | 100 | R$ 1041.98 |
 | GELATOS | 91 | R$ 642.09 |
 | LINHA FIT | 40 | R$ 143.49 |
 | ARTESANAIS | 30 | R$ 284.70 |
 | FRIOS E LATICINIOS | 26 | R$ 279.68 |
-| DESCARTÁVEIS E UTILIDADES | 22 | R$ 148.18 |
+| DESCARTÁVEIS E UTILIDADES | 23 | R$ 154.97 |
 | MATERIAIS ELETRONICOS | 14 | R$ 244.86 |
 | CARNES E AVES | 13 | R$ 238.87 |
 | CARNES | 11 | R$ 188.43 |
@@ -32,7 +32,7 @@
 | 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 167 | R$ 916.32 |
 | 1732 | PIRULITO IOGURTE DORI 11,2G | 146 | R$ 211.44 |
 | 1420 | REFRIGERANTE COCA COLA 2L | 127 | R$ 1686.93 |
-| 132 | PACOQUITA SANTA HELENA 20G | 119 | R$ 189.21 |
+| 132 | PACOQUITA SANTA HELENA 20G | 121 | R$ 192.39 |
 | 1395 | CERVEJA HEINEKEN 350ML | 104 | R$ 768.56 |
 | 1464 | REFRIGERANTE COCA COLA ZERO  2L | 103 | R$ 1353.37 |
 | 236 | BALA DE GOMA IOGURTE 32G | 65 | R$ 129.35 |
@@ -150,6 +150,6 @@
 | 2026-11-26 | 28 | R$ 246.82 |
 | 2026-11-27 | 26 | R$ 246.14 |
 | 2026-11-28 | 21 | R$ 146.59 |
-| 2026-11-29 | 12 | R$ 125.38 |
+| 2026-11-29 | 32 | R$ 283.78 |
 
-*Última atualização: 29/11/2026 08:09:48*
+*Última atualização: 29/11/2026 16:39:05*

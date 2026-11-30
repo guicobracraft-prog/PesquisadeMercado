@@ -1,18 +1,18 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 3846
+**Total de unidades vendidas:** 3865
 
-**Valor total vendido:** R$ 28334.75
+**Valor total vendido:** R$ 28445.16
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 958 | R$ 4106.27 |
-| BEBIDA NÃO ALCÓLICA | 954 | R$ 9253.65 |
-| BEBIDA ALCÓLICA | 804 | R$ 5077.44 |
-| MERCEARIA | 471 | R$ 3911.34 |
-| SALGADOS E SNACKS | 203 | R$ 1361.92 |
+| DOCES | 964 | R$ 4142.41 |
+| BEBIDA NÃO ALCÓLICA | 960 | R$ 9289.99 |
+| BEBIDA ALCÓLICA | 808 | R$ 5099.40 |
+| MERCEARIA | 472 | R$ 3919.33 |
+| SALGADOS E SNACKS | 205 | R$ 1369.90 |
 | FRIOS E CONGELADOS | 107 | R$ 1391.07 |
 | HIGIENE E LIMPEZA | 101 | R$ 1055.97 |
 | GELATOS | 91 | R$ 642.09 |
@@ -29,14 +29,14 @@
 | ID | Produto | Quantidade | Valor Total |
 |----|---------|-----------:|------------:|
 | 1511 | CERVEJA PURO MALTE AMSTEL 269ML | 276 | R$ 1294.44 |
-| 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 167 | R$ 916.32 |
+| 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 171 | R$ 938.28 |
 | 1732 | PIRULITO IOGURTE DORI 11,2G | 151 | R$ 218.89 |
 | 1420 | REFRIGERANTE COCA COLA 2L | 128 | R$ 1700.92 |
-| 132 | PACOQUITA SANTA HELENA 20G | 121 | R$ 192.39 |
+| 132 | PACOQUITA SANTA HELENA 20G | 123 | R$ 195.57 |
 | 1395 | CERVEJA HEINEKEN 350ML | 112 | R$ 827.68 |
 | 1464 | REFRIGERANTE COCA COLA ZERO  2L | 106 | R$ 1395.34 |
 | 236 | BALA DE GOMA IOGURTE 32G | 65 | R$ 129.35 |
-| 1400 | BALA DE GOMA FRUTAS DORI 32G | 64 | R$ 135.66 |
+| 1400 | BALA DE GOMA FRUTAS DORI 32G | 65 | R$ 137.85 |
 | 190 | REFRIGERANTE COCA COLA ZERO 310ML | 48 | R$ 265.32 |
 | 1385 | REFRIGERANTE GUARANA ANTARCTICA 2L | 46 | R$ 576.04 |
 | 1406 | REFRIGERANTE GUARANA ANTARCTICA ZERO 2L | 45 | R$ 566.55 |
@@ -47,7 +47,7 @@
 | 204 | ENERGETICO ENERGY ORIGINAL MONSTER 473ML | 37 | R$ 522.73 |
 | 61 | REFRIGERANTE SPRITE 310ML | 36 | R$ 197.64 |
 | 288 | AGUA MINERAL COM GAS INDAIA 500ML | 35 | R$ 122.15 |
-| 44 | H2O LIMONETO 500ML | 33 | R$ 259.24 |
+| 44 | H2O LIMONETO 500ML | 34 | R$ 267.23 |
 
 ## 📅 Vendas por Dia
 
@@ -151,5 +151,6 @@
 | 2026-11-27 | 26 | R$ 246.14 |
 | 2026-11-28 | 21 | R$ 146.59 |
 | 2026-11-29 | 79 | R$ 627.41 |
+| 2026-11-30 | 19 | R$ 110.41 |
 
-*Última atualização: 29/11/2026 22:41:08*
+*Última atualização: 30/11/2026 07:44:03*

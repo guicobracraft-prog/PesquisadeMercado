@@ -1,0 +1,59 @@
+======================================================================
+RELATÓRIO DIÁRIO DE VENDAS - 2026-12-03
+======================================================================
+
+Total de unidades vendidas: 48
+Valor total vendido: R$ 395.12
+
+VENDAS POR PRODUTO
+----------------------------------------------------------------------
+ID     Produto                                    Qtd  Valor Total
+----------------------------------------------------------------------
+1732   PIRULITO IOGURTE DORI 11,2G                  6      R$ 8.94
+103    REFRIGERANTE GUARANA ANTARCTICA 269ML        5     R$ 28.95
+1397   CERVEJA PURO MALTE AMSTEL LATA 350ML         3     R$ 18.87
+1464   REFRIGERANTE COCA COLA ZERO  2L              2     R$ 29.98
+1465   CHOCOLATE SNICKERS ORIGINAL 40G              2     R$ 13.78
+1682   WAFER MORANGO RANCHEIRO 78G                  2      R$ 7.78
+1593   AGUA MINERAL NATURAL MARIZA 500ML            2      R$ 7.58
+278    OLEO DE SOJA SOYA 900ML                      2     R$ 19.78
+1344   PAO DE FORMA TRADICIONAL VISCONTI 400G       2     R$ 23.18
+13     CHOCOLATE AO LEITE KITKAT NESTLE 41,5G       1      R$ 6.99
+1773   MACARRAO CUP NOODLES CURRY 70G               1      R$ 7.99
+1725   SALGADINHO QUEIJO SKINY 60G                  1      R$ 5.99
+1488   LIMPADOR MULTIUSO LAVANDA LIMPOL 500 ML      1      R$ 5.49
+1373   ARROZ PARBOILIZADO URBANO 1KG                1      R$ 7.59
+1460   DESODORANTE AEROSOL ORIGINAL  PROTECT ..     1     R$ 16.89
+1411   LEITE DE COCO MENINA  200ML                  1      R$ 7.29
+1829   QUEIJO MUSSARELA FLEURY 150G                 1     R$ 10.99
+1329   FIO DENTAL MENTHA HILLO 50M                  1     R$ 10.89
+1332   CREME DE AVELA NUTELLA 350G                  1     R$ 35.49
+70     GATORADE UVA 500ML                           1      R$ 8.99
+1741   MACARRAO ESPAGUETE 8 SEMOLADO GALO 500G      1      R$ 6.99
+1406   REFRIGERANTE GUARANA ANTARCTICA ZERO 2L      1     R$ 14.99
+1843   BALA FINI TUBES MORANGO AZEDINHO 27G         1      R$ 3.99
+1537   BALA FINI AMORAS 100G                        1      R$ 7.99
+1467   ENERGETICO ULTRA MONSTER 473ML               1     R$ 14.89
+1519   CHOCOLATE SUFLAIR DUO NESTLE 80G             1     R$ 12.99
+1667   TORRONE COM AMENDOIM 70G                     1      R$ 4.89
+1400   BALA DE GOMA FRUTAS DORI 32G                 1      R$ 2.19
+1804   BATATA CONGELADA PRIME FRIES 2KG             1     R$ 29.99
+90     BISCOITO BONO DOCE DE LEITE 90G              1      R$ 5.29
+1454   SUCO DE MANGA NUTRI 1L                       1      R$ 7.49
+----------------------------------------------------------------------
+
+VENDAS POR CATEGORIA
+----------------------------------------------------------------------
+Categoria                                  Qtd  Valor Total
+----------------------------------------------------------------------
+DOCES                                       17     R$ 74.83
+BEBIDA NÃO ALCÓLICA                         13    R$ 112.87
+MERCEARIA                                    9    R$ 108.31
+HIGIENE E LIMPEZA                            3     R$ 33.27
+BEBIDA ALCÓLICA                              3     R$ 18.87
+FRIOS E CONGELADOS                           2     R$ 40.98
+SALGADOS E SNACKS                            1      R$ 5.99
+----------------------------------------------------------------------
+
+Gerado em: 04/12/2026 05:41:54
+======================================================================

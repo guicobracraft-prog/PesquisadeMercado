@@ -1,16 +1,16 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4022
+**Total de unidades vendidas:** 4030
 
-**Valor total vendido:** R$ 29734.19
+**Valor total vendido:** R$ 29770.11
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 1012 | R$ 4344.73 |
-| BEBIDA NÃO ALCÓLICA | 1009 | R$ 9791.80 |
-| BEBIDA ALCÓLICA | 831 | R$ 5312.67 |
+| DOCES | 1018 | R$ 4367.17 |
+| BEBIDA NÃO ALCÓLICA | 1010 | R$ 9799.79 |
+| BEBIDA ALCÓLICA | 832 | R$ 5318.16 |
 | MERCEARIA | 491 | R$ 4102.84 |
 | SALGADOS E SNACKS | 214 | R$ 1439.81 |
 | FRIOS E CONGELADOS | 110 | R$ 1443.04 |
@@ -28,14 +28,14 @@
 
 | ID | Produto | Quantidade | Valor Total |
 |----|---------|-----------:|------------:|
-| 1511 | CERVEJA PURO MALTE AMSTEL 269ML | 281 | R$ 1318.69 |
+| 1511 | CERVEJA PURO MALTE AMSTEL 269ML | 282 | R$ 1324.18 |
 | 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 179 | R$ 984.60 |
 | 1732 | PIRULITO IOGURTE DORI 11,2G | 162 | R$ 235.28 |
 | 1420 | REFRIGERANTE COCA COLA 2L | 133 | R$ 1775.87 |
 | 132 | PACOQUITA SANTA HELENA 20G | 128 | R$ 203.52 |
 | 1395 | CERVEJA HEINEKEN 350ML | 112 | R$ 827.68 |
 | 1464 | REFRIGERANTE COCA COLA ZERO  2L | 111 | R$ 1470.29 |
-| 1400 | BALA DE GOMA FRUTAS DORI 32G | 70 | R$ 148.80 |
+| 1400 | BALA DE GOMA FRUTAS DORI 32G | 72 | R$ 153.18 |
 | 236 | BALA DE GOMA IOGURTE 32G | 65 | R$ 129.35 |
 | 190 | REFRIGERANTE COCA COLA ZERO 310ML | 50 | R$ 276.90 |
 | 1385 | REFRIGERANTE GUARANA ANTARCTICA 2L | 49 | R$ 621.01 |
@@ -155,6 +155,6 @@
 | 2026-12-01 | 5 | R$ 25.15 |
 | 2026-12-02 | 30 | R$ 238.40 |
 | 2026-12-03 | 48 | R$ 395.12 |
-| 2026-12-04 | 41 | R$ 386.69 |
+| 2026-12-04 | 49 | R$ 422.61 |
 
-*Última atualização: 04/12/2026 14:30:30*
+*Última atualização: 04/12/2026 21:19:00*

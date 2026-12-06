@@ -1,8 +1,8 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4102
+**Total de unidades vendidas:** 4114
 
-**Valor total vendido:** R$ 30288.18
+**Valor total vendido:** R$ 30366.66
 
 ## 🏷️ Vendas por Categoria
 
@@ -10,11 +10,11 @@
 |-----------|-----------:|------------:|
 | DOCES | 1042 | R$ 4458.53 |
 | BEBIDA NÃO ALCÓLICA | 1028 | R$ 9970.51 |
-| BEBIDA ALCÓLICA | 846 | R$ 5449.42 |
+| BEBIDA ALCÓLICA | 856 | R$ 5515.32 |
 | MERCEARIA | 496 | R$ 4142.48 |
-| SALGADOS E SNACKS | 217 | R$ 1456.78 |
+| SALGADOS E SNACKS | 218 | R$ 1462.77 |
 | FRIOS E CONGELADOS | 111 | R$ 1466.03 |
-| HIGIENE E LIMPEZA | 109 | R$ 1135.19 |
+| HIGIENE E LIMPEZA | 110 | R$ 1141.78 |
 | GELATOS | 91 | R$ 642.09 |
 | LINHA FIT | 41 | R$ 146.48 |
 | ARTESANAIS | 30 | R$ 284.70 |
@@ -29,7 +29,7 @@
 | ID | Produto | Quantidade | Valor Total |
 |----|---------|-----------:|------------:|
 | 1511 | CERVEJA PURO MALTE AMSTEL 269ML | 285 | R$ 1340.65 |
-| 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 184 | R$ 1016.05 |
+| 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 191 | R$ 1060.08 |
 | 1732 | PIRULITO IOGURTE DORI 11,2G | 165 | R$ 239.75 |
 | 1420 | REFRIGERANTE COCA COLA 2L | 139 | R$ 1865.81 |
 | 132 | PACOQUITA SANTA HELENA 20G | 133 | R$ 211.47 |
@@ -157,6 +157,6 @@
 | 2026-12-03 | 48 | R$ 395.12 |
 | 2026-12-04 | 49 | R$ 422.61 |
 | 2026-12-05 | 33 | R$ 264.27 |
-| 2026-12-06 | 39 | R$ 253.80 |
+| 2026-12-06 | 51 | R$ 332.28 |
 
-*Última atualização: 06/12/2026 11:02:07*
+*Última atualização: 06/12/2026 19:08:38*

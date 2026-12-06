@@ -1,0 +1,46 @@
+======================================================================
+RELATÓRIO DIÁRIO DE VENDAS - 2026-12-05
+======================================================================
+
+Total de unidades vendidas: 33
+Valor total vendido: R$ 264.27
+
+VENDAS POR PRODUTO
+----------------------------------------------------------------------
+ID     Produto                                    Qtd  Valor Total
+----------------------------------------------------------------------
+1420   REFRIGERANTE COCA COLA 2L                    5     R$ 74.95
+1395   CERVEJA HEINEKEN 350ML                       3     R$ 24.57
+1401   SABONETE DE AMENDOAS JOHNSONS 80G            3     R$ 13.17
+1397   CERVEJA PURO MALTE AMSTEL LATA 350ML         2     R$ 12.58
+1400   BALA DE GOMA FRUTAS DORI 32G                 2      R$ 4.38
+1732   PIRULITO IOGURTE DORI 11,2G                  2      R$ 2.98
+100    REFRIGERANTE GUARANA ANTARCTICA ZERO 2..     2     R$ 11.58
+13     CHOCOLATE AO LEITE KITKAT NESTLE 41,5G       2     R$ 13.98
+190    REFRIGERANTE COCA COLA ZERO 310ML            2     R$ 11.58
+1538   BALA FINI TUBES TWISTER 80G                  1      R$ 7.99
+1341   AZEITONA VERDE TIO PACO 100G                 1      R$ 9.49
+1511   CERVEJA PURO MALTE AMSTEL 269ML              1      R$ 5.49
+1352   SABAO EM PO MINUANO AZUL 800G                1     R$ 14.99
+89     BISCOITO COOKIES CHOCOLATE NESTLE 60G        1      R$ 5.49
+1778   PIZZA DE CALABRESA SADIA 460G                1     R$ 22.99
+1539   BALA FINI DENTADURAS 100G                    1      R$ 7.99
+1733   BALA FINI TUBES MORANGO 80G                  1      R$ 7.99
+1345   KETCHUP TRADICIONAL PREDILECTA 400G          1      R$ 8.29
+288    AGUA MINERAL COM GAS INDAIA 500ML            1      R$ 3.79
+----------------------------------------------------------------------
+
+VENDAS POR CATEGORIA
+----------------------------------------------------------------------
+Categoria                                  Qtd  Valor Total
+----------------------------------------------------------------------
+DOCES                                       10     R$ 50.80
+BEBIDA NÃO ALCÓLICA                         10    R$ 101.90
+BEBIDA ALCÓLICA                              6     R$ 42.64
+HIGIENE E LIMPEZA                            4     R$ 28.16
+MERCEARIA                                    2     R$ 17.78
+FRIOS E CONGELADOS                           1     R$ 22.99
+----------------------------------------------------------------------
+
+Gerado em: 06/12/2026 01:37:25
+======================================================================

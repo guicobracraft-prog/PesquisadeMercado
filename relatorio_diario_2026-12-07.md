@@ -1,0 +1,45 @@
+# 📊 Relatório Diário de Vendas - 2026-12-07
+
+**Total de unidades vendidas:** 24
+**Valor total vendido:** R$ 179.66
+
+## 🛒 Vendas por Produto
+
+| ID | Produto | Quantidade | Valor Total |
+|----|---------|-----------:|------------:|
+| 1732 | PIRULITO IOGURTE DORI 11,2G | 2 | R$ 2.98 |
+| 1673 | MACARRAO NISSIN GALINHA CAIPIRA 80G | 2 | R$ 8.38 |
+| 298 | BOMBOM DE SORVETE SABORES | 2 | R$ 29.98 |
+| 131 | TRIDENT MORANGO 8G | 1 | R$ 4.39 |
+| 1420 | REFRIGERANTE COCA COLA 2L | 1 | R$ 14.99 |
+| 1674 | MACARRAO NISSIN CARNE 80G | 1 | R$ 4.19 |
+| 89 | BISCOITO COOKIES CHOCOLATE NESTLE 60G | 1 | R$ 5.49 |
+| 1563 | AGUA MINERAL COM GAS INDAIA 1,5L | 1 | R$ 5.89 |
+| 1456 | LEITE INTEGRAL PIRACANJUBA 1L | 1 | R$ 8.49 |
+| 1334 | FAROFA TRADICIONAL YOKI 400G | 1 | R$ 11.89 |
+| 1370 | ACUCAR UNIAO 1KG | 1 | R$ 8.99 |
+| 1796 | CERVEJA HEINEKEN 269ML | 1 | R$ 7.29 |
+| 1401 | SABONETE DE AMENDOAS JOHNSONS 80G | 1 | R$ 4.39 |
+| 1786 | SALGADINHO ORIGINAL SKINY 60G | 1 | R$ 5.99 |
+| 1855 | REQUEIJAO SUPREMO TRAD 200G | 1 | R$ 10.49 |
+| 1331 | TORRADA TRADICIONAL BAUDUCCO 142G | 1 | R$ 7.29 |
+| 1550 | ESCOVA DENTAL PREMIER ULTRA COLGATE | 1 | R$ 8.39 |
+| 1525 | BISCOITO BONO MORANGO 90G | 1 | R$ 5.29 |
+| 1503 | WAFER CHOCOLATE RANCHEIRO 78G | 1 | R$ 3.89 |
+| 1754 | PAPEL HIGIENICO PERSONAL VIP 12UN | 1 | R$ 15.49 |
+| 1318 | BISCOITO COOKIES ALPINO NESTLE 60G | 1 | R$ 5.49 |
+
+## 🏷️ Vendas por Categoria
+
+| Categoria | Quantidade | Valor Total |
+|-----------|-----------:|------------:|
+| DOCES | 7 | R$ 27.53 |
+| MERCEARIA | 7 | R$ 49.23 |
+| HIGIENE E LIMPEZA | 3 | R$ 28.27 |
+| BEBIDA NÃO ALCÓLICA | 2 | R$ 20.88 |
+| GELATOS | 2 | R$ 29.98 |
+| BEBIDA ALCÓLICA | 1 | R$ 7.29 |
+| SALGADOS E SNACKS | 1 | R$ 5.99 |
+| FRIOS E CONGELADOS | 1 | R$ 10.49 |
+
+*Gerado em 08/12/2026 00:52:18*

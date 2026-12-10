@@ -1,25 +1,25 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4190
+**Total de unidades vendidas:** 4198
 
-**Valor total vendido:** R$ 30971.30
+**Valor total vendido:** R$ 31025.12
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 1059 | R$ 4524.96 |
+| DOCES | 1064 | R$ 4545.81 |
 | BEBIDA NÃO ALCÓLICA | 1044 | R$ 10144.45 |
 | BEBIDA ALCÓLICA | 869 | R$ 5598.09 |
 | MERCEARIA | 509 | R$ 4235.85 |
 | SALGADOS E SNACKS | 222 | R$ 1487.73 |
-| HIGIENE E LIMPEZA | 116 | R$ 1205.52 |
-| FRIOS E CONGELADOS | 113 | R$ 1490.51 |
+| HIGIENE E LIMPEZA | 117 | R$ 1220.51 |
+| FRIOS E CONGELADOS | 114 | R$ 1501.50 |
 | GELATOS | 96 | R$ 717.04 |
 | LINHA FIT | 41 | R$ 146.48 |
 | ARTESANAIS | 30 | R$ 284.70 |
 | FRIOS E LATICINIOS | 26 | R$ 279.68 |
-| DESCARTÁVEIS E UTILIDADES | 25 | R$ 170.15 |
+| DESCARTÁVEIS E UTILIDADES | 26 | R$ 177.14 |
 | MATERIAIS ELETRONICOS | 16 | R$ 258.84 |
 | CARNES E AVES | 13 | R$ 238.87 |
 | CARNES | 11 | R$ 188.43 |
@@ -43,8 +43,8 @@
 | 1465 | CHOCOLATE SNICKERS ORIGINAL 40G | 45 | R$ 311.34 |
 | 204 | ENERGETICO ENERGY ORIGINAL MONSTER 473ML | 44 | R$ 626.96 |
 | 55 | REFRIGERANTE COCA COLA 310ML | 43 | R$ 238.47 |
+| 281 | BALA MENTOS FANTA LARANJA 37,5G | 40 | R$ 141.30 |
 | 288 | AGUA MINERAL COM GAS INDAIA 500ML | 39 | R$ 137.31 |
-| 281 | BALA MENTOS FANTA LARANJA 37,5G | 38 | R$ 133.32 |
 | 1511 | CERVEJA AMSTEL PURO MALTE 269ML | 37 | R$ 173.53 |
 | 61 | REFRIGERANTE SPRITE 310ML | 36 | R$ 197.64 |
 | 44 | H2O LIMONETO 500ML | 34 | R$ 267.23 |
@@ -161,5 +161,6 @@
 | 2026-12-07 | 24 | R$ 179.66 |
 | 2026-12-08 | 38 | R$ 301.42 |
 | 2026-12-09 | 14 | R$ 123.56 |
+| 2026-12-10 | 8 | R$ 53.82 |
 
-*Última atualização: 09/12/2026 10:51:29*
+*Última atualização: 10/12/2026 01:45:55*

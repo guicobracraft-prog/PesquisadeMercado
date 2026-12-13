@@ -1,0 +1,72 @@
+======================================================================
+RELATÓRIO DIÁRIO DE VENDAS - 2026-12-12
+======================================================================
+
+Total de unidades vendidas: 88
+Valor total vendido: R$ 649.81
+
+VENDAS POR PRODUTO
+----------------------------------------------------------------------
+ID     Produto                                    Qtd  Valor Total
+----------------------------------------------------------------------
+1511   CERVEJA PURO MALTE AMSTEL 269ML             23    R$ 126.27
+1464   REFRIGERANTE COCA COLA ZERO  2L              6     R$ 89.94
+1400   BALA DE GOMA FRUTAS DORI 32G                 5     R$ 10.95
+1687   SUCO DE PESSEGO NUTRI 1L                     3     R$ 22.47
+103    REFRIGERANTE GUARANA ANTARCTICA 269ML        3     R$ 17.37
+281    BALA MENTOS FANTA LARANJA 37,5G              3     R$ 11.97
+1829   QUEIJO MUSSARELA FLEURY 150G                 2     R$ 21.98
+13     CHOCOLATE AO LEITE KITKAT NESTLE 41,5G       2     R$ 13.98
+1397   CERVEJA PURO MALTE AMSTEL LATA 350ML         2     R$ 12.58
+298    BOMBOM DE SORVETE SABORES                    2     R$ 29.98
+1732   PIRULITO IOGURTE DORI 11,2G                  2      R$ 2.98
+1423   CALDO GALINHA MAGGI 57G                      2     R$ 11.18
+1834   CERVEJA HEINEKEN ULTIMATE 350ML              2     R$ 23.98
+1673   MACARRAO NISSIN GALINHA CAIPIRA 80G          2      R$ 8.78
+1786   SALGADINHO ORIGINAL SKINY 60G                2     R$ 11.98
+277    CREME DE LEITE PIRACANJUBA 200G              2      R$ 9.98
+1811   VODKA SMIRNOFF ICE LATA 269ML                1      R$ 9.99
+18     CHOCOLATE LOLLO NESTLE 28G                   1      R$ 5.89
+165    SALGADINHO TORCIDA BACON 60G                 1      R$ 3.99
+1734   DETERGENTE COCO LIMPOL 500ML                 1      R$ 5.49
+57     BATATA CREME E CEBOLA PRINGLES 109G          1     R$ 15.99
+1574   AGUA DE COCO  PURO COCO 1L                   1     R$ 11.99
+1456   LEITE INTEGRAL PIRACANJUBA 1L                1      R$ 8.59
+1428   PILHA ELGIN  AA 04 UN                        1      R$ 6.99
+82     AMENDOIM JAPONES DORI 75G                    1      R$ 6.49
+50     BARRA DE CEREAL BOLO DE CHOCOLATE NUTR..     1      R$ 2.99
+70     GATORADE UVA 500ML                           1      R$ 8.99
+1348   WAFER BAUNILHA RANCHEIRO 78G                 1      R$ 3.89
+55     REFRIGERANTE COCA COLA 310ML                 1      R$ 5.79
+1467   ENERGETICO ULTRA MONSTER 473ML               1     R$ 14.89
+1832   AUROGGETS COM QUEIJO KIDS AURORA 275G        1     R$ 14.99
+205    ENERGETICO MANGO MONSTER 473ML               1     R$ 14.89
+1535   MOLHO DE TOMATE POMODORO 300G                1      R$ 3.89
+1741   MACARRAO ESPAGUETE 8 SEMOLADO GALO 500G      1      R$ 7.98
+204    ENERGETICO ENERGY ORIGINAL MONSTER 473ML     1     R$ 14.89
+69     GATORADE LIMAO 500ML                         1      R$ 8.99
+1667   TORRONE COM AMENDOIM 70G                     1      R$ 4.89
+1385   REFRIGERANTE GUARANA ANTARCTICA 2L           1     R$ 14.99
+1850   PAO DE FORMA SEVEN BOYS 430G                 1     R$ 11.99
+270    DETERGENTE LIMAO MINUANO 500ML               1      R$ 5.49
+1849   QUEIJO RALADO ITALAC 40G                     1      R$ 8.49
+----------------------------------------------------------------------
+
+VENDAS POR CATEGORIA
+----------------------------------------------------------------------
+Categoria                                  Qtd  Valor Total
+----------------------------------------------------------------------
+BEBIDA ALCÓLICA                             28    R$ 172.82
+BEBIDA NÃO ALCÓLICA                         20    R$ 225.20
+DOCES                                       15     R$ 54.55
+MERCEARIA                                   11     R$ 70.88
+SALGADOS E SNACKS                            5     R$ 38.45
+FRIOS E CONGELADOS                           3     R$ 36.97
+GELATOS                                      2     R$ 29.98
+HIGIENE E LIMPEZA                            2     R$ 10.98
+MATERIAIS ELETRONICOS                        1      R$ 6.99
+LINHA FIT                                    1      R$ 2.99
+----------------------------------------------------------------------
+
+Gerado em: 13/12/2026 05:16:53
+======================================================================

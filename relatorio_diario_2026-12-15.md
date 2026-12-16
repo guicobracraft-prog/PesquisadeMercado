@@ -1,0 +1,42 @@
+# 📊 Relatório Diário de Vendas - 2026-12-15
+
+**Total de unidades vendidas:** 30
+**Valor total vendido:** R$ 191.80
+
+## 🛒 Vendas por Produto
+
+| ID | Produto | Quantidade | Valor Total |
+|----|---------|-----------:|------------:|
+| 1732 | PIRULITO IOGURTE DORI 11,2G | 4 | R$ 5.96 |
+| 298 | BOMBOM DE SORVETE SABORES | 4 | R$ 59.96 |
+| 1516 | BALA FINI BANANAS 100G | 2 | R$ 15.98 |
+| 132 | PACOQUITA SANTA HELENA 20G | 2 | R$ 3.18 |
+| 51 | BARRA DE CEREAL AVEIA COM BANANA E MEL NUTRY 22G | 2 | R$ 5.98 |
+| 103 | REFRIGERANTE GUARANA ANTARCTICA 269ML | 2 | R$ 11.58 |
+| 1400 | BALA DE GOMA FRUTAS DORI 32G | 2 | R$ 4.38 |
+| 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 1 | R$ 6.29 |
+| 55 | REFRIGERANTE COCA COLA 310ML | 1 | R$ 5.79 |
+| 1786 | SALGADINHO ORIGINAL SKINY 60G | 1 | R$ 5.99 |
+| 1796 | CERVEJA HEINEKEN 269ML | 1 | R$ 7.29 |
+| 1417 | GOIABADA PREDILECTA 300G | 1 | R$ 6.99 |
+| 1806 | MACARRAO NISSIN CALABRESA PICANTE 80G | 1 | R$ 4.39 |
+| 1456 | LEITE INTEGRAL PIRACANJUBA 1L | 1 | R$ 8.59 |
+| 1571 | COCO RALADO MENINA 50G | 1 | R$ 4.89 |
+| 1667 | TORRONE COM AMENDOIM 70G | 1 | R$ 4.89 |
+| 69 | GATORADE LIMAO 500ML | 1 | R$ 8.99 |
+| 204 | ENERGETICO ENERGY ORIGINAL MONSTER 473ML | 1 | R$ 14.89 |
+| 100 | REFRIGERANTE GUARANA ANTARCTICA ZERO 269ML | 1 | R$ 5.79 |
+
+## 🏷️ Vendas por Categoria
+
+| Categoria | Quantidade | Valor Total |
+|-----------|-----------:|------------:|
+| DOCES | 11 | R$ 34.39 |
+| BEBIDA NÃO ALCÓLICA | 6 | R$ 47.04 |
+| MERCEARIA | 4 | R$ 24.86 |
+| GELATOS | 4 | R$ 59.96 |
+| BEBIDA ALCÓLICA | 2 | R$ 13.58 |
+| LINHA FIT | 2 | R$ 5.98 |
+| SALGADOS E SNACKS | 1 | R$ 5.99 |
+
+*Gerado em 16/12/2026 02:19:49*

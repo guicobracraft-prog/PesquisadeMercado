@@ -1,17 +1,17 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4441
+**Total de unidades vendidas:** 4446
 
-**Valor total vendido:** R$ 32843.58
+**Valor total vendido:** R$ 32888.03
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 1127 | R$ 4770.38 |
-| BEBIDA NÃO ALCÓLICA | 1093 | R$ 10691.56 |
+| DOCES | 1128 | R$ 4777.37 |
+| BEBIDA NÃO ALCÓLICA | 1095 | R$ 10712.54 |
 | BEBIDA ALCÓLICA | 932 | R$ 6064.66 |
-| MERCEARIA | 535 | R$ 4407.18 |
+| MERCEARIA | 537 | R$ 4423.66 |
 | SALGADOS E SNACKS | 233 | R$ 1572.12 |
 | HIGIENE E LIMPEZA | 123 | R$ 1259.95 |
 | FRIOS E CONGELADOS | 121 | R$ 1616.73 |
@@ -167,5 +167,6 @@
 | 2026-12-14 | 3 | R$ 17.27 |
 | 2026-12-15 | 30 | R$ 191.80 |
 | 2026-12-16 | 69 | R$ 547.41 |
+| 2026-12-17 | 5 | R$ 44.45 |
 
-*Última atualização: 16/12/2026 20:16:32*
+*Última atualização: 17/12/2026 00:44:30*

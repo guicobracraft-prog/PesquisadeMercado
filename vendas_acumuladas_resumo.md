@@ -1,15 +1,15 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4446
+**Total de unidades vendidas:** 4447
 
-**Valor total vendido:** R$ 32888.03
+**Valor total vendido:** R$ 32903.02
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
 | DOCES | 1128 | R$ 4777.37 |
-| BEBIDA NÃO ALCÓLICA | 1095 | R$ 10712.54 |
+| BEBIDA NÃO ALCÓLICA | 1096 | R$ 10727.53 |
 | BEBIDA ALCÓLICA | 932 | R$ 6064.66 |
 | MERCEARIA | 537 | R$ 4423.66 |
 | SALGADOS E SNACKS | 233 | R$ 1572.12 |
@@ -38,7 +38,7 @@
 | 1400 | BALA DE GOMA FRUTAS DORI 32G | 85 | R$ 181.65 |
 | 236 | BALA DE GOMA IOGURTE 32G | 65 | R$ 129.35 |
 | 190 | REFRIGERANTE COCA COLA ZERO 310ML | 57 | R$ 317.43 |
-| 1385 | REFRIGERANTE GUARANA ANTARCTICA 2L | 52 | R$ 665.98 |
+| 1385 | REFRIGERANTE GUARANA ANTARCTICA 2L | 53 | R$ 680.97 |
 | 1406 | REFRIGERANTE GUARANA ANTARCTICA ZERO 2L | 52 | R$ 671.48 |
 | 204 | ENERGETICO ENERGY ORIGINAL MONSTER 473ML | 49 | R$ 701.41 |
 | 55 | REFRIGERANTE COCA COLA 310ML | 47 | R$ 261.63 |
@@ -167,6 +167,6 @@
 | 2026-12-14 | 3 | R$ 17.27 |
 | 2026-12-15 | 30 | R$ 191.80 |
 | 2026-12-16 | 69 | R$ 547.41 |
-| 2026-12-17 | 5 | R$ 44.45 |
+| 2026-12-17 | 6 | R$ 59.44 |
 
-*Última atualização: 17/12/2026 00:44:30*
+*Última atualização: 17/12/2026 07:39:50*

@@ -1,15 +1,15 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4457
+**Total de unidades vendidas:** 4458
 
-**Valor total vendido:** R$ 32983.02
+**Valor total vendido:** R$ 32988.81
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
 | DOCES | 1133 | R$ 4803.92 |
-| BEBIDA NÃO ALCÓLICA | 1101 | R$ 10780.98 |
+| BEBIDA NÃO ALCÓLICA | 1102 | R$ 10786.77 |
 | BEBIDA ALCÓLICA | 932 | R$ 6064.66 |
 | MERCEARIA | 537 | R$ 4423.66 |
 | SALGADOS E SNACKS | 233 | R$ 1572.12 |
@@ -41,7 +41,7 @@
 | 1385 | REFRIGERANTE GUARANA ANTARCTICA 2L | 54 | R$ 695.96 |
 | 1406 | REFRIGERANTE GUARANA ANTARCTICA ZERO 2L | 52 | R$ 671.48 |
 | 204 | ENERGETICO ENERGY ORIGINAL MONSTER 473ML | 50 | R$ 716.30 |
-| 55 | REFRIGERANTE COCA COLA 310ML | 47 | R$ 261.63 |
+| 55 | REFRIGERANTE COCA COLA 310ML | 48 | R$ 267.42 |
 | 1465 | CHOCOLATE SNICKERS ORIGINAL 40G | 46 | R$ 318.23 |
 | 281 | BALA MENTOS FANTA LARANJA 37,5G | 45 | R$ 161.25 |
 | 288 | AGUA MINERAL COM GAS INDAIA 500ML | 39 | R$ 137.31 |
@@ -168,5 +168,6 @@
 | 2026-12-15 | 30 | R$ 191.80 |
 | 2026-12-16 | 69 | R$ 547.41 |
 | 2026-12-17 | 16 | R$ 139.44 |
+| 2026-12-18 | 1 | R$ 5.79 |
 
-*Última atualização: 18/12/2026 02:59:36*
+*Última atualização: 18/12/2026 09:03:20*

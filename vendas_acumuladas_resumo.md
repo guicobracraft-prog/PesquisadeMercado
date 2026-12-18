@@ -1,22 +1,22 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4458
+**Total de unidades vendidas:** 4464
 
-**Valor total vendido:** R$ 32988.81
+**Valor total vendido:** R$ 33026.75
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 1133 | R$ 4803.92 |
-| BEBIDA NÃO ALCÓLICA | 1102 | R$ 10786.77 |
+| DOCES | 1135 | R$ 4806.90 |
+| BEBIDA NÃO ALCÓLICA | 1105 | R$ 10818.74 |
 | BEBIDA ALCÓLICA | 932 | R$ 6064.66 |
 | MERCEARIA | 537 | R$ 4423.66 |
 | SALGADOS E SNACKS | 233 | R$ 1572.12 |
 | HIGIENE E LIMPEZA | 123 | R$ 1259.95 |
 | FRIOS E CONGELADOS | 121 | R$ 1616.73 |
 | GELATOS | 105 | R$ 833.95 |
-| LINHA FIT | 44 | R$ 155.45 |
+| LINHA FIT | 45 | R$ 158.44 |
 | ARTESANAIS | 30 | R$ 284.70 |
 | DESCARTÁVEIS E UTILIDADES | 28 | R$ 193.12 |
 | FRIOS E LATICINIOS | 26 | R$ 279.68 |
@@ -30,7 +30,7 @@
 |----|---------|-----------:|------------:|
 | 1511 | CERVEJA PURO MALTE AMSTEL 269ML | 311 | R$ 1483.39 |
 | 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 211 | R$ 1185.88 |
-| 1732 | PIRULITO IOGURTE DORI 11,2G | 182 | R$ 265.08 |
+| 1732 | PIRULITO IOGURTE DORI 11,2G | 184 | R$ 268.06 |
 | 1420 | REFRIGERANTE COCA COLA 2L | 144 | R$ 1940.76 |
 | 132 | PACOQUITA SANTA HELENA 20G | 142 | R$ 225.78 |
 | 1464 | REFRIGERANTE COCA COLA ZERO  2L | 121 | R$ 1620.19 |
@@ -38,7 +38,7 @@
 | 1400 | BALA DE GOMA FRUTAS DORI 32G | 85 | R$ 181.65 |
 | 236 | BALA DE GOMA IOGURTE 32G | 65 | R$ 129.35 |
 | 190 | REFRIGERANTE COCA COLA ZERO 310ML | 58 | R$ 323.22 |
-| 1385 | REFRIGERANTE GUARANA ANTARCTICA 2L | 54 | R$ 695.96 |
+| 1385 | REFRIGERANTE GUARANA ANTARCTICA 2L | 55 | R$ 710.95 |
 | 1406 | REFRIGERANTE GUARANA ANTARCTICA ZERO 2L | 52 | R$ 671.48 |
 | 204 | ENERGETICO ENERGY ORIGINAL MONSTER 473ML | 50 | R$ 716.30 |
 | 55 | REFRIGERANTE COCA COLA 310ML | 48 | R$ 267.42 |
@@ -168,6 +168,6 @@
 | 2026-12-15 | 30 | R$ 191.80 |
 | 2026-12-16 | 69 | R$ 547.41 |
 | 2026-12-17 | 16 | R$ 139.44 |
-| 2026-12-18 | 1 | R$ 5.79 |
+| 2026-12-18 | 7 | R$ 43.73 |
 
-*Última atualização: 18/12/2026 09:03:20*
+*Última atualização: 18/12/2026 14:55:37*

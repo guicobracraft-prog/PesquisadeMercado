@@ -1,15 +1,15 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4451
+**Total de unidades vendidas:** 4457
 
-**Valor total vendido:** R$ 32932.38
+**Valor total vendido:** R$ 32983.02
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 1130 | R$ 4785.95 |
-| BEBIDA NÃO ALCÓLICA | 1098 | R$ 10748.31 |
+| DOCES | 1133 | R$ 4803.92 |
+| BEBIDA NÃO ALCÓLICA | 1101 | R$ 10780.98 |
 | BEBIDA ALCÓLICA | 932 | R$ 6064.66 |
 | MERCEARIA | 537 | R$ 4423.66 |
 | SALGADOS E SNACKS | 233 | R$ 1572.12 |
@@ -37,10 +37,10 @@
 | 1395 | CERVEJA HEINEKEN 350ML | 115 | R$ 852.25 |
 | 1400 | BALA DE GOMA FRUTAS DORI 32G | 85 | R$ 181.65 |
 | 236 | BALA DE GOMA IOGURTE 32G | 65 | R$ 129.35 |
-| 190 | REFRIGERANTE COCA COLA ZERO 310ML | 57 | R$ 317.43 |
+| 190 | REFRIGERANTE COCA COLA ZERO 310ML | 58 | R$ 323.22 |
 | 1385 | REFRIGERANTE GUARANA ANTARCTICA 2L | 54 | R$ 695.96 |
 | 1406 | REFRIGERANTE GUARANA ANTARCTICA ZERO 2L | 52 | R$ 671.48 |
-| 204 | ENERGETICO ENERGY ORIGINAL MONSTER 473ML | 49 | R$ 701.41 |
+| 204 | ENERGETICO ENERGY ORIGINAL MONSTER 473ML | 50 | R$ 716.30 |
 | 55 | REFRIGERANTE COCA COLA 310ML | 47 | R$ 261.63 |
 | 1465 | CHOCOLATE SNICKERS ORIGINAL 40G | 46 | R$ 318.23 |
 | 281 | BALA MENTOS FANTA LARANJA 37,5G | 45 | R$ 161.25 |
@@ -167,6 +167,6 @@
 | 2026-12-14 | 3 | R$ 17.27 |
 | 2026-12-15 | 30 | R$ 191.80 |
 | 2026-12-16 | 69 | R$ 547.41 |
-| 2026-12-17 | 10 | R$ 88.80 |
+| 2026-12-17 | 16 | R$ 139.44 |
 
-*Última atualização: 17/12/2026 13:59:21*
+*Última atualização: 17/12/2026 21:06:45*

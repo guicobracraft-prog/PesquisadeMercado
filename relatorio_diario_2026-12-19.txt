@@ -1,0 +1,48 @@
+======================================================================
+RELATÓRIO DIÁRIO DE VENDAS - 2026-12-19
+======================================================================
+
+Total de unidades vendidas: 43
+Valor total vendido: R$ 303.37
+
+VENDAS POR PRODUTO
+----------------------------------------------------------------------
+ID     Produto                                    Qtd  Valor Total
+----------------------------------------------------------------------
+1732   PIRULITO IOGURTE DORI 11,2G                  7     R$ 10.43
+1397   CERVEJA PURO MALTE AMSTEL LATA 350ML         6     R$ 37.74
+1420   REFRIGERANTE COCA COLA 2L                    4     R$ 59.96
+1796   CERVEJA HEINEKEN 269ML                       3     R$ 21.87
+1400   BALA DE GOMA FRUTAS DORI 32G                 2      R$ 4.38
+1464   REFRIGERANTE COCA COLA ZERO  2L              2     R$ 29.98
+1456   LEITE INTEGRAL PIRACANJUBA 1L                2     R$ 17.18
+132    PACOQUITA SANTA HELENA 20G                   2      R$ 3.18
+55     REFRIGERANTE COCA COLA 310ML                 2     R$ 11.58
+190    REFRIGERANTE COCA COLA ZERO 310ML            1      R$ 5.79
+1399   CAIXA DE BOMBOM NESTLE 220G                  1     R$ 21.99
+1747   APARELHO DE BARBEAR BIC UN                   1      R$ 6.29
+213    H2O LIMAO 500ML                              1      R$ 7.99
+1467   ENERGETICO ULTRA MONSTER 473ML               1     R$ 14.89
+8      TRIDENT MENTA 8G                             1      R$ 4.39
+279    FLOCAO DE MILHO TIO EMILIO 400G              1      R$ 2.39
+1845   BALA FINI TUBES TWISTER 27G                  1      R$ 3.99
+88     BISCOITO COOKIES GALAK NESTLE 60G            1      R$ 5.59
+205    ENERGETICO MANGO MONSTER 473ML               1     R$ 14.89
+1593   AGUA MINERAL NATURAL MARIZA 500ML            1      R$ 3.79
+1327   FERMENTO BIOLOGICO FLEISCHMANN 3UN           1      R$ 3.09
+48     ENERGETICO FRUTAS TROPICAIS BALY 473ML       1     R$ 11.99
+----------------------------------------------------------------------
+
+VENDAS POR CATEGORIA
+----------------------------------------------------------------------
+Categoria                                  Qtd  Valor Total
+----------------------------------------------------------------------
+DOCES                                       15     R$ 53.95
+BEBIDA NÃO ALCÓLICA                         14    R$ 160.86
+BEBIDA ALCÓLICA                              9     R$ 59.61
+MERCEARIA                                    4     R$ 22.66
+HIGIENE E LIMPEZA                            1      R$ 6.29
+----------------------------------------------------------------------
+
+Gerado em: 20/12/2026 04:16:52
+======================================================================

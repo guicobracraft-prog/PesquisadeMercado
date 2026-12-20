@@ -1,24 +1,24 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4534
+**Total de unidades vendidas:** 4574
 
-**Valor total vendido:** R$ 33552.45
+**Valor total vendido:** R$ 33958.45
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 1162 | R$ 4906.53 |
-| BEBIDA NÃO ALCÓLICA | 1126 | R$ 11068.23 |
+| DOCES | 1168 | R$ 4939.27 |
+| BEBIDA NÃO ALCÓLICA | 1129 | R$ 11095.10 |
 | BEBIDA ALCÓLICA | 946 | R$ 6155.72 |
-| MERCEARIA | 542 | R$ 4454.91 |
+| MERCEARIA | 544 | R$ 4470.89 |
 | SALGADOS E SNACKS | 233 | R$ 1572.12 |
-| HIGIENE E LIMPEZA | 124 | R$ 1266.24 |
+| HIGIENE E LIMPEZA | 144 | R$ 1529.94 |
 | FRIOS E CONGELADOS | 122 | R$ 1629.72 |
-| GELATOS | 105 | R$ 833.95 |
+| GELATOS | 106 | R$ 848.94 |
 | LINHA FIT | 45 | R$ 158.44 |
+| DESCARTÁVEIS E UTILIDADES | 36 | R$ 244.84 |
 | ARTESANAIS | 30 | R$ 284.70 |
-| DESCARTÁVEIS E UTILIDADES | 28 | R$ 193.12 |
 | FRIOS E LATICINIOS | 26 | R$ 279.68 |
 | MATERIAIS ELETRONICOS | 21 | R$ 321.79 |
 | CARNES E AVES | 13 | R$ 238.87 |
@@ -170,6 +170,6 @@
 | 2026-12-17 | 16 | R$ 139.44 |
 | 2026-12-18 | 21 | R$ 116.99 |
 | 2026-12-19 | 43 | R$ 303.37 |
-| 2026-12-20 | 13 | R$ 149.07 |
+| 2026-12-20 | 53 | R$ 555.07 |
 
-*Última atualização: 20/12/2026 10:53:07*
+*Última atualização: 20/12/2026 15:01:16*

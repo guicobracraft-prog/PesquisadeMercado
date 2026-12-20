@@ -1,14 +1,14 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4532
+**Total de unidades vendidas:** 4534
 
-**Valor total vendido:** R$ 33513.47
+**Valor total vendido:** R$ 33552.45
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 1161 | R$ 4902.54 |
+| DOCES | 1162 | R$ 4906.53 |
 | BEBIDA NÃO ALCÓLICA | 1126 | R$ 11068.23 |
 | BEBIDA ALCÓLICA | 946 | R$ 6155.72 |
 | MERCEARIA | 542 | R$ 4454.91 |
@@ -20,7 +20,7 @@
 | ARTESANAIS | 30 | R$ 284.70 |
 | DESCARTÁVEIS E UTILIDADES | 28 | R$ 193.12 |
 | FRIOS E LATICINIOS | 26 | R$ 279.68 |
-| MATERIAIS ELETRONICOS | 20 | R$ 286.80 |
+| MATERIAIS ELETRONICOS | 21 | R$ 321.79 |
 | CARNES E AVES | 13 | R$ 238.87 |
 | CARNES | 11 | R$ 188.43 |
 
@@ -170,6 +170,6 @@
 | 2026-12-17 | 16 | R$ 139.44 |
 | 2026-12-18 | 21 | R$ 116.99 |
 | 2026-12-19 | 43 | R$ 303.37 |
-| 2026-12-20 | 11 | R$ 110.09 |
+| 2026-12-20 | 13 | R$ 149.07 |
 
-*Última atualização: 20/12/2026 04:16:52*
+*Última atualização: 20/12/2026 10:53:07*

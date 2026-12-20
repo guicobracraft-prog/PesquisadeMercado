@@ -1,20 +1,20 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4574
+**Total de unidades vendidas:** 4577
 
-**Valor total vendido:** R$ 33958.45
+**Valor total vendido:** R$ 34005.42
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
 | DOCES | 1168 | R$ 4939.27 |
-| BEBIDA NÃO ALCÓLICA | 1129 | R$ 11095.10 |
+| BEBIDA NÃO ALCÓLICA | 1131 | R$ 11126.08 |
 | BEBIDA ALCÓLICA | 946 | R$ 6155.72 |
 | MERCEARIA | 544 | R$ 4470.89 |
 | SALGADOS E SNACKS | 233 | R$ 1572.12 |
 | HIGIENE E LIMPEZA | 144 | R$ 1529.94 |
-| FRIOS E CONGELADOS | 122 | R$ 1629.72 |
+| FRIOS E CONGELADOS | 123 | R$ 1645.71 |
 | GELATOS | 106 | R$ 848.94 |
 | LINHA FIT | 45 | R$ 158.44 |
 | DESCARTÁVEIS E UTILIDADES | 36 | R$ 244.84 |
@@ -33,7 +33,7 @@
 | 1732 | PIRULITO IOGURTE DORI 11,2G | 194 | R$ 282.96 |
 | 1420 | REFRIGERANTE COCA COLA 2L | 149 | R$ 2015.71 |
 | 132 | PACOQUITA SANTA HELENA 20G | 145 | R$ 230.55 |
-| 1464 | REFRIGERANTE COCA COLA ZERO  2L | 126 | R$ 1695.14 |
+| 1464 | REFRIGERANTE COCA COLA ZERO  2L | 127 | R$ 1710.13 |
 | 1395 | CERVEJA HEINEKEN 350ML | 115 | R$ 852.25 |
 | 1400 | BALA DE GOMA FRUTAS DORI 32G | 89 | R$ 190.41 |
 | 236 | BALA DE GOMA IOGURTE 32G | 65 | R$ 129.35 |
@@ -170,6 +170,6 @@
 | 2026-12-17 | 16 | R$ 139.44 |
 | 2026-12-18 | 21 | R$ 116.99 |
 | 2026-12-19 | 43 | R$ 303.37 |
-| 2026-12-20 | 53 | R$ 555.07 |
+| 2026-12-20 | 56 | R$ 602.04 |
 
-*Última atualização: 20/12/2026 15:01:16*
+*Última atualização: 20/12/2026 18:59:11*

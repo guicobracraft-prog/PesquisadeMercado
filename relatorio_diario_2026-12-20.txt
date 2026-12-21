@@ -1,0 +1,61 @@
+======================================================================
+RELATÓRIO DIÁRIO DE VENDAS - 2026-12-20
+======================================================================
+
+Total de unidades vendidas: 56
+Valor total vendido: R$ 602.04
+
+VENDAS POR PRODUTO
+----------------------------------------------------------------------
+ID     Produto                                    Qtd  Valor Total
+----------------------------------------------------------------------
+1464   REFRIGERANTE COCA COLA ZERO  2L              4     R$ 59.96
+1311   VEJA DESENGORDURANTE 400ML                   4     R$ 49.96
+1402   LENCO UMEDECIDO PAMPERS 48UN                 4     R$ 63.56
+1309   DESODORANTE ORIGINAL ROLON DOVE 30ML         3     R$ 37.17
+1461   DESODORANTE AEROSOL PROTECT CARE NIVEA..     3     R$ 50.97
+1328   COTONETE COTTON LINE 75UN                    3     R$ 12.87
+1403   FILTRO DE PAPEL NOBRE 100                    3     R$ 20.97
+1313   TIRA MANCHAS VANISH GEL 500ML                2     R$ 42.58
+38     PIPOCA DOCE IEIE 40G                         2      R$ 5.98
+1733   BALA FINI TUBES MORANGO 80G                  2     R$ 15.98
+1835   CHA MATE LIMAO LEAO 300ML                    2     R$ 11.98
+1418   ISQUEIRO COLORIDO UN                         2     R$ 13.98
+1333   PIPOCA DE MICROONDAS NATURAL COM SAL Y..     2     R$ 15.98
+1382   PRATO DESCARTAVEL TERMOPOT 21CM 10UN         2     R$ 13.18
+1400   BALA DE GOMA FRUTAS DORI 32G                 1      R$ 2.19
+1420   REFRIGERANTE COCA COLA 2L                    1     R$ 14.99
+1794   CHOCOLATE WHITE KITKAT NESTLE 41,5G          1      R$ 6.99
+1499   BISCOITO BONO CHOCOLATE 90G                  1      R$ 5.29
+190    REFRIGERANTE COCA COLA ZERO 310ML            1      R$ 5.79
+13     CHOCOLATE AO LEITE KITKAT NESTLE 41,5G       1      R$ 6.99
+1538   BALA FINI TUBES TWISTER 80G                  1      R$ 7.99
+1467   ENERGETICO ULTRA MONSTER 473ML               1     R$ 14.89
+1843   BALA FINI TUBES MORANGO AZEDINHO 27G         1      R$ 3.99
+1561   FONE DE OUVIDO HEADPHONES WIRELESS P47       1     R$ 34.99
+1315   LIMPADOR MULTIUSO LIMPOL 500ML               1      R$ 6.59
+298    BOMBOM DE SORVETE SABORES                    1     R$ 14.99
+1589   CHOCOLATE SNICKERS WHITE 40G                 1      R$ 6.89
+266    GUARDANAPO DE PAPEL NOTAVEL 50UN             1      R$ 3.59
+1348   WAFER BAUNILHA RANCHEIRO 78G                 1      R$ 3.89
+205    ENERGETICO MANGO MONSTER 473ML               1     R$ 14.89
+1600   FETUCCINI BOLONHESA PERDIGAO 300G            1     R$ 15.99
+1469   ENERGETICO CAIPIRINHA BALY 2L                1     R$ 15.99
+----------------------------------------------------------------------
+
+VENDAS POR CATEGORIA
+----------------------------------------------------------------------
+Categoria                                  Qtd  Valor Total
+----------------------------------------------------------------------
+HIGIENE E LIMPEZA                           20    R$ 263.70
+DOCES                                       12     R$ 66.18
+BEBIDA NÃO ALCÓLICA                         11    R$ 138.49
+DESCARTÁVEIS E UTILIDADES                    8     R$ 51.72
+MERCEARIA                                    2     R$ 15.98
+MATERIAIS ELETRONICOS                        1     R$ 34.99
+GELATOS                                      1     R$ 14.99
+FRIOS E CONGELADOS                           1     R$ 15.99
+----------------------------------------------------------------------
+
+Gerado em: 21/12/2026 03:34:58
+======================================================================

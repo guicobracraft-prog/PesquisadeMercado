@@ -1,21 +1,21 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4606
+**Total de unidades vendidas:** 4619
 
-**Valor total vendido:** R$ 34180.83
+**Valor total vendido:** R$ 34289.20
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 1178 | R$ 4969.57 |
-| BEBIDA NÃO ALCÓLICA | 1135 | R$ 11159.84 |
+| DOCES | 1179 | R$ 4977.56 |
+| BEBIDA NÃO ALCÓLICA | 1139 | R$ 11200.80 |
 | BEBIDA ALCÓLICA | 954 | R$ 6213.74 |
-| MERCEARIA | 545 | R$ 4478.88 |
+| MERCEARIA | 548 | R$ 4499.85 |
 | SALGADOS E SNACKS | 233 | R$ 1572.12 |
 | HIGIENE E LIMPEZA | 144 | R$ 1529.94 |
-| FRIOS E CONGELADOS | 125 | R$ 1667.29 |
-| GELATOS | 109 | R$ 865.41 |
+| FRIOS E CONGELADOS | 126 | R$ 1681.28 |
+| GELATOS | 111 | R$ 879.89 |
 | LINHA FIT | 45 | R$ 158.44 |
 | DESCARTÁVEIS E UTILIDADES | 37 | R$ 252.13 |
 | ARTESANAIS | 30 | R$ 284.70 |
@@ -23,6 +23,7 @@
 | MATERIAIS ELETRONICOS | 21 | R$ 321.79 |
 | CARNES E AVES | 13 | R$ 238.87 |
 | CARNES | 11 | R$ 188.43 |
+| SUPLEMENTOS | 2 | R$ 9.98 |
 
 ## 🛒 Top 20 Produtos Mais Vendidos
 
@@ -38,7 +39,7 @@
 | 1400 | BALA DE GOMA FRUTAS DORI 32G | 90 | R$ 192.60 |
 | 236 | BALA DE GOMA IOGURTE 32G | 65 | R$ 129.35 |
 | 190 | REFRIGERANTE COCA COLA ZERO 310ML | 60 | R$ 334.80 |
-| 1385 | REFRIGERANTE GUARANA ANTARCTICA 2L | 55 | R$ 710.95 |
+| 1385 | REFRIGERANTE GUARANA ANTARCTICA 2L | 56 | R$ 725.94 |
 | 1406 | REFRIGERANTE GUARANA ANTARCTICA ZERO 2L | 52 | R$ 671.48 |
 | 55 | REFRIGERANTE COCA COLA 310ML | 51 | R$ 284.79 |
 | 204 | ENERGETICO ENERGY ORIGINAL MONSTER 473ML | 50 | R$ 716.30 |
@@ -171,6 +172,6 @@
 | 2026-12-18 | 21 | R$ 116.99 |
 | 2026-12-19 | 43 | R$ 303.37 |
 | 2026-12-20 | 56 | R$ 602.04 |
-| 2026-12-21 | 29 | R$ 175.41 |
+| 2026-12-21 | 42 | R$ 283.78 |
 
-*Última atualização: 21/12/2026 13:24:05*
+*Última atualização: 21/12/2026 20:20:09*

@@ -1,16 +1,16 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4627
+**Total de unidades vendidas:** 4629
 
-**Valor total vendido:** R$ 34367.82
+**Valor total vendido:** R$ 34381.40
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
 | DOCES | 1181 | R$ 4984.54 |
-| BEBIDA NÃO ALCÓLICA | 1142 | R$ 11236.57 |
-| BEBIDA ALCÓLICA | 955 | R$ 6220.03 |
+| BEBIDA NÃO ALCÓLICA | 1143 | R$ 11242.36 |
+| BEBIDA ALCÓLICA | 956 | R$ 6227.82 |
 | MERCEARIA | 549 | R$ 4507.44 |
 | SALGADOS E SNACKS | 233 | R$ 1572.12 |
 | HIGIENE E LIMPEZA | 145 | R$ 1551.93 |
@@ -38,7 +38,7 @@
 | 1395 | CERVEJA HEINEKEN 350ML | 115 | R$ 852.25 |
 | 1400 | BALA DE GOMA FRUTAS DORI 32G | 90 | R$ 192.60 |
 | 236 | BALA DE GOMA IOGURTE 32G | 65 | R$ 129.35 |
-| 190 | REFRIGERANTE COCA COLA ZERO 310ML | 60 | R$ 334.80 |
+| 190 | REFRIGERANTE COCA COLA ZERO 310ML | 61 | R$ 340.59 |
 | 1385 | REFRIGERANTE GUARANA ANTARCTICA 2L | 56 | R$ 725.94 |
 | 1406 | REFRIGERANTE GUARANA ANTARCTICA ZERO 2L | 52 | R$ 671.48 |
 | 55 | REFRIGERANTE COCA COLA 310ML | 51 | R$ 284.79 |
@@ -173,6 +173,6 @@
 | 2026-12-19 | 43 | R$ 303.37 |
 | 2026-12-20 | 56 | R$ 602.04 |
 | 2026-12-21 | 42 | R$ 283.78 |
-| 2026-12-22 | 8 | R$ 78.62 |
+| 2026-12-22 | 10 | R$ 92.20 |
 
-*Última atualização: 22/12/2026 01:39:49*
+*Última atualização: 22/12/2026 09:15:37*

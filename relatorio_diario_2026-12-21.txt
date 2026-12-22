@@ -1,0 +1,56 @@
+======================================================================
+RELATÓRIO DIÁRIO DE VENDAS - 2026-12-21
+======================================================================
+
+Total de unidades vendidas: 42
+Valor total vendido: R$ 283.78
+
+VENDAS POR PRODUTO
+----------------------------------------------------------------------
+ID     Produto                                    Qtd  Valor Total
+----------------------------------------------------------------------
+1732   PIRULITO IOGURTE DORI 11,2G                  6      R$ 8.94
+1796   CERVEJA HEINEKEN 269ML                       4     R$ 29.16
+150    PICOLE DOCE DE LEITE                         3     R$ 16.47
+1881   SUCO DE UVA NUTRY 1L                         3     R$ 23.97
+1397   CERVEJA PURO MALTE AMSTEL LATA 350ML         3     R$ 18.87
+1318   BISCOITO COOKIES ALPINO NESTLE 60G           2     R$ 11.18
+1632   PAPEL ALUMINIO PRATSY 4M                     1      R$ 7.29
+1400   BALA DE GOMA FRUTAS DORI 32G                 1      R$ 2.19
+138    PICOLE MALTINE                               1      R$ 5.49
+1514   BALA FINI MINHOCAS CITRICAS 100G             1      R$ 7.99
+1833   MARGARINA COM SAL QUALY 250G                 1      R$ 9.59
+48     ENERGETICO FRUTAS TROPICAIS BALY 473ML       1     R$ 11.99
+55     REFRIGERANTE COCA COLA 310ML                 1      R$ 5.79
+1861   REQUEIJAO CREMOSO TIROLEZ 200G               1     R$ 11.99
+1811   VODKA SMIRNOFF ICE LATA 269ML                1      R$ 9.99
+1374   ARROZ BRANCO URBANO 1KG                      1      R$ 7.99
+1856   BALA FINI SORVETINHO 80G                     1      R$ 7.99
+1700   TIRINHAS DE FRANGO AURORA 275G               1     R$ 13.99
+1885   FARINHA DE TRIGO LILITA 1KG                  1      R$ 5.99
+1687   SUCO DE PESSEGO NUTRI 1L                     1      R$ 7.99
+1623   FERMENTO EM PO ROYAL 100G                    1      R$ 7.99
+1417   GOIABADA PREDILECTA 300G                     1      R$ 6.99
+1616   SUCO DE MANGA DEL VALLE 1L                   1      R$ 9.99
+182    PRE TREINO NUCLEAR GEL GUARANA 25G           1      R$ 4.99
+180    GEL DE CARBOIDRATO MORANGO 30G               1      R$ 4.99
+126    PICOLE SABORITO                              1      R$ 8.99
+1385   REFRIGERANTE GUARANA ANTARCTICA 2L           1     R$ 14.99
+----------------------------------------------------------------------
+
+VENDAS POR CATEGORIA
+----------------------------------------------------------------------
+Categoria                                  Qtd  Valor Total
+----------------------------------------------------------------------
+DOCES                                       11     R$ 38.29
+BEBIDA ALCÓLICA                              8     R$ 58.02
+BEBIDA NÃO ALCÓLICA                          8     R$ 74.72
+GELATOS                                      5     R$ 30.95
+MERCEARIA                                    4     R$ 28.96
+FRIOS E CONGELADOS                           3     R$ 35.57
+SUPLEMENTOS                                  2      R$ 9.98
+DESCARTÁVEIS E UTILIDADES                    1      R$ 7.29
+----------------------------------------------------------------------
+
+Gerado em: 22/12/2026 01:39:49
+======================================================================

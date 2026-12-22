@@ -1,19 +1,19 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4619
+**Total de unidades vendidas:** 4627
 
-**Valor total vendido:** R$ 34289.20
+**Valor total vendido:** R$ 34367.82
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 1179 | R$ 4977.56 |
-| BEBIDA NÃO ALCÓLICA | 1139 | R$ 11200.80 |
-| BEBIDA ALCÓLICA | 954 | R$ 6213.74 |
-| MERCEARIA | 548 | R$ 4499.85 |
+| DOCES | 1181 | R$ 4984.54 |
+| BEBIDA NÃO ALCÓLICA | 1142 | R$ 11236.57 |
+| BEBIDA ALCÓLICA | 955 | R$ 6220.03 |
+| MERCEARIA | 549 | R$ 4507.44 |
 | SALGADOS E SNACKS | 233 | R$ 1572.12 |
-| HIGIENE E LIMPEZA | 144 | R$ 1529.94 |
+| HIGIENE E LIMPEZA | 145 | R$ 1551.93 |
 | FRIOS E CONGELADOS | 126 | R$ 1681.28 |
 | GELATOS | 111 | R$ 879.89 |
 | LINHA FIT | 45 | R$ 158.44 |
@@ -30,11 +30,11 @@
 | ID | Produto | Quantidade | Valor Total |
 |----|---------|-----------:|------------:|
 | 1511 | CERVEJA PURO MALTE AMSTEL 269ML | 311 | R$ 1483.39 |
-| 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 225 | R$ 1273.94 |
+| 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 226 | R$ 1280.23 |
 | 1732 | PIRULITO IOGURTE DORI 11,2G | 200 | R$ 291.90 |
-| 1420 | REFRIGERANTE COCA COLA 2L | 149 | R$ 2015.71 |
+| 1420 | REFRIGERANTE COCA COLA 2L | 150 | R$ 2030.70 |
 | 132 | PACOQUITA SANTA HELENA 20G | 145 | R$ 230.55 |
-| 1464 | REFRIGERANTE COCA COLA ZERO  2L | 127 | R$ 1710.13 |
+| 1464 | REFRIGERANTE COCA COLA ZERO  2L | 128 | R$ 1725.12 |
 | 1395 | CERVEJA HEINEKEN 350ML | 115 | R$ 852.25 |
 | 1400 | BALA DE GOMA FRUTAS DORI 32G | 90 | R$ 192.60 |
 | 236 | BALA DE GOMA IOGURTE 32G | 65 | R$ 129.35 |
@@ -173,5 +173,6 @@
 | 2026-12-19 | 43 | R$ 303.37 |
 | 2026-12-20 | 56 | R$ 602.04 |
 | 2026-12-21 | 42 | R$ 283.78 |
+| 2026-12-22 | 8 | R$ 78.62 |
 
-*Última atualização: 21/12/2026 20:20:09*
+*Última atualização: 22/12/2026 01:39:49*

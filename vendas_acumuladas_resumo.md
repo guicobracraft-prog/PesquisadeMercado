@@ -1,21 +1,21 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4661
+**Total de unidades vendidas:** 4678
 
-**Valor total vendido:** R$ 34623.87
+**Valor total vendido:** R$ 34755.90
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 1192 | R$ 5018.63 |
-| BEBIDA NÃO ALCÓLICA | 1152 | R$ 11337.67 |
-| BEBIDA ALCÓLICA | 956 | R$ 6227.82 |
-| MERCEARIA | 551 | R$ 4520.31 |
+| DOCES | 1195 | R$ 5043.60 |
+| BEBIDA NÃO ALCÓLICA | 1156 | R$ 11388.43 |
+| BEBIDA ALCÓLICA | 958 | R$ 6240.40 |
+| MERCEARIA | 554 | R$ 4531.08 |
 | SALGADOS E SNACKS | 236 | R$ 1588.09 |
 | HIGIENE E LIMPEZA | 147 | R$ 1588.71 |
-| FRIOS E CONGELADOS | 127 | R$ 1693.27 |
-| GELATOS | 113 | R$ 890.87 |
+| FRIOS E CONGELADOS | 128 | R$ 1704.26 |
+| GELATOS | 117 | R$ 912.83 |
 | LINHA FIT | 45 | R$ 158.44 |
 | DESCARTÁVEIS E UTILIDADES | 38 | R$ 261.12 |
 | ARTESANAIS | 31 | R$ 300.19 |
@@ -30,11 +30,11 @@
 | ID | Produto | Quantidade | Valor Total |
 |----|---------|-----------:|------------:|
 | 1511 | CERVEJA PURO MALTE AMSTEL 269ML | 311 | R$ 1483.39 |
-| 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 226 | R$ 1280.23 |
+| 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 228 | R$ 1292.81 |
 | 1732 | PIRULITO IOGURTE DORI 11,2G | 207 | R$ 304.43 |
-| 1420 | REFRIGERANTE COCA COLA 2L | 150 | R$ 2030.70 |
+| 1420 | REFRIGERANTE COCA COLA 2L | 151 | R$ 2045.69 |
 | 132 | PACOQUITA SANTA HELENA 20G | 145 | R$ 230.55 |
-| 1464 | REFRIGERANTE COCA COLA ZERO  2L | 129 | R$ 1740.11 |
+| 1464 | REFRIGERANTE COCA COLA ZERO  2L | 131 | R$ 1770.09 |
 | 1395 | CERVEJA HEINEKEN 350ML | 115 | R$ 852.25 |
 | 1400 | BALA DE GOMA FRUTAS DORI 32G | 90 | R$ 192.60 |
 | 236 | BALA DE GOMA IOGURTE 32G | 65 | R$ 129.35 |
@@ -174,6 +174,6 @@
 | 2026-12-20 | 56 | R$ 602.04 |
 | 2026-12-21 | 42 | R$ 283.78 |
 | 2026-12-22 | 13 | R$ 137.97 |
-| 2026-12-23 | 29 | R$ 196.70 |
+| 2026-12-23 | 46 | R$ 328.73 |
 
-*Última atualização: 23/12/2026 16:22:51*
+*Última atualização: 23/12/2026 20:53:33*

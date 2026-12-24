@@ -1,24 +1,24 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4721
+**Total de unidades vendidas:** 4743
 
-**Valor total vendido:** R$ 35080.97
+**Valor total vendido:** R$ 35289.25
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 1205 | R$ 5115.80 |
-| BEBIDA NÃO ALCÓLICA | 1168 | R$ 11498.01 |
-| BEBIDA ALCÓLICA | 972 | R$ 6336.16 |
-| MERCEARIA | 556 | R$ 4548.66 |
+| DOCES | 1206 | R$ 5117.49 |
+| BEBIDA NÃO ALCÓLICA | 1173 | R$ 11554.46 |
+| BEBIDA ALCÓLICA | 978 | R$ 6373.90 |
+| MERCEARIA | 560 | R$ 4594.62 |
 | SALGADOS E SNACKS | 240 | R$ 1606.05 |
 | HIGIENE E LIMPEZA | 147 | R$ 1588.71 |
 | FRIOS E CONGELADOS | 129 | R$ 1716.25 |
-| GELATOS | 117 | R$ 912.83 |
+| GELATOS | 118 | R$ 918.32 |
 | LINHA FIT | 45 | R$ 158.44 |
-| DESCARTÁVEIS E UTILIDADES | 38 | R$ 261.12 |
-| ARTESANAIS | 31 | R$ 300.19 |
+| DESCARTÁVEIS E UTILIDADES | 40 | R$ 275.10 |
+| ARTESANAIS | 34 | R$ 347.16 |
 | FRIOS E LATICINIOS | 26 | R$ 279.68 |
 | MATERIAIS ELETRONICOS | 21 | R$ 321.79 |
 | CARNES E AVES | 13 | R$ 238.87 |
@@ -30,10 +30,10 @@
 | ID | Produto | Quantidade | Valor Total |
 |----|---------|-----------:|------------:|
 | 1511 | CERVEJA PURO MALTE AMSTEL 269ML | 311 | R$ 1483.39 |
-| 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 238 | R$ 1355.71 |
+| 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 244 | R$ 1393.45 |
 | 1732 | PIRULITO IOGURTE DORI 11,2G | 207 | R$ 304.43 |
-| 1420 | REFRIGERANTE COCA COLA 2L | 152 | R$ 2060.68 |
-| 132 | PACOQUITA SANTA HELENA 20G | 146 | R$ 232.24 |
+| 1420 | REFRIGERANTE COCA COLA 2L | 154 | R$ 2090.66 |
+| 132 | PACOQUITA SANTA HELENA 20G | 147 | R$ 233.93 |
 | 1464 | REFRIGERANTE COCA COLA ZERO  2L | 132 | R$ 1785.08 |
 | 1395 | CERVEJA HEINEKEN 350ML | 115 | R$ 852.25 |
 | 1400 | BALA DE GOMA FRUTAS DORI 32G | 91 | R$ 194.79 |
@@ -48,7 +48,7 @@
 | 1796 | CERVEJA HEINEKEN 269ML | 41 | R$ 283.69 |
 | 288 | AGUA MINERAL COM GAS INDAIA 500ML | 40 | R$ 141.10 |
 | 1511 | CERVEJA AMSTEL PURO MALTE 269ML | 37 | R$ 173.53 |
-| 1467 | ENERGETICO ULTRA MONSTER 473ML | 36 | R$ 510.54 |
+| 1467 | ENERGETICO ULTRA MONSTER 473ML | 37 | R$ 525.43 |
 
 ## 📅 Vendas por Dia
 
@@ -175,6 +175,6 @@
 | 2026-12-21 | 42 | R$ 283.78 |
 | 2026-12-22 | 13 | R$ 137.97 |
 | 2026-12-23 | 46 | R$ 328.73 |
-| 2026-12-24 | 43 | R$ 325.07 |
+| 2026-12-24 | 65 | R$ 533.35 |
 
-*Última atualização: 24/12/2026 14:59:42*
+*Última atualização: 24/12/2026 19:32:22*

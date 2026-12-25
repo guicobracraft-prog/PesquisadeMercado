@@ -1,18 +1,18 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4766
+**Total de unidades vendidas:** 4779
 
-**Valor total vendido:** R$ 35493.52
+**Valor total vendido:** R$ 35581.09
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 1209 | R$ 5130.66 |
-| BEBIDA NÃO ALCÓLICA | 1179 | R$ 11617.80 |
-| BEBIDA ALCÓLICA | 992 | R$ 6501.66 |
-| MERCEARIA | 560 | R$ 4594.62 |
-| SALGADOS E SNACKS | 240 | R$ 1606.05 |
+| DOCES | 1210 | R$ 5134.65 |
+| BEBIDA NÃO ALCÓLICA | 1180 | R$ 11632.69 |
+| BEBIDA ALCÓLICA | 1001 | R$ 6558.27 |
+| MERCEARIA | 561 | R$ 4600.21 |
+| SALGADOS E SNACKS | 241 | R$ 1612.54 |
 | HIGIENE E LIMPEZA | 147 | R$ 1588.71 |
 | FRIOS E CONGELADOS | 129 | R$ 1716.25 |
 | GELATOS | 118 | R$ 918.32 |
@@ -30,7 +30,7 @@
 | ID | Produto | Quantidade | Valor Total |
 |----|---------|-----------:|------------:|
 | 1511 | CERVEJA PURO MALTE AMSTEL 269ML | 311 | R$ 1483.39 |
-| 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 253 | R$ 1450.06 |
+| 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 262 | R$ 1506.67 |
 | 1732 | PIRULITO IOGURTE DORI 11,2G | 207 | R$ 304.43 |
 | 1420 | REFRIGERANTE COCA COLA 2L | 154 | R$ 2090.66 |
 | 132 | PACOQUITA SANTA HELENA 20G | 147 | R$ 233.93 |
@@ -47,8 +47,8 @@
 | 281 | BALA MENTOS FANTA LARANJA 37,5G | 46 | R$ 165.24 |
 | 1796 | CERVEJA HEINEKEN 269ML | 41 | R$ 283.69 |
 | 288 | AGUA MINERAL COM GAS INDAIA 500ML | 40 | R$ 141.10 |
+| 1467 | ENERGETICO ULTRA MONSTER 473ML | 38 | R$ 540.32 |
 | 1511 | CERVEJA AMSTEL PURO MALTE 269ML | 37 | R$ 173.53 |
-| 1467 | ENERGETICO ULTRA MONSTER 473ML | 37 | R$ 525.43 |
 
 ## 📅 Vendas por Dia
 
@@ -176,6 +176,6 @@
 | 2026-12-22 | 13 | R$ 137.97 |
 | 2026-12-23 | 46 | R$ 328.73 |
 | 2026-12-24 | 65 | R$ 533.35 |
-| 2026-12-25 | 23 | R$ 204.27 |
+| 2026-12-25 | 36 | R$ 291.84 |
 
-*Última atualização: 25/12/2026 06:38:47*
+*Última atualização: 25/12/2026 18:44:12*

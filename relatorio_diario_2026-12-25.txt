@@ -1,0 +1,51 @@
+======================================================================
+RELATÓRIO DIÁRIO DE VENDAS - 2026-12-25
+======================================================================
+
+Total de unidades vendidas: 58
+Valor total vendido: R$ 495.32
+
+VENDAS POR PRODUTO
+----------------------------------------------------------------------
+ID     Produto                                    Qtd  Valor Total
+----------------------------------------------------------------------
+1397   CERVEJA PURO MALTE AMSTEL LATA 350ML        18    R$ 113.22
+1796   CERVEJA HEINEKEN 269ML                       8     R$ 58.32
+1720   CERVEJA PURE GOLD STELLA ARTOIS 269ML        4     R$ 31.16
+8      TRIDENT MENTA 8G                             3     R$ 13.17
+1420   REFRIGERANTE COCA COLA 2L                    3     R$ 44.97
+1464   REFRIGERANTE COCA COLA ZERO  2L              2     R$ 29.98
+55     REFRIGERANTE COCA COLA 310ML                 2     R$ 11.58
+1768   LEITE CONDENSADO PIRACANJUBA 395G            2     R$ 16.98
+1485   PIPOCA DE MICROONDAS MANTEIGA DE CINEM..     2     R$ 15.98
+1387   VINHO CHILENO CONCHA Y TORO BRANCO SUA..     1     R$ 39.99
+103    REFRIGERANTE GUARANA ANTARCTICA 269ML        1      R$ 5.79
+1878   REFRIGERANTE FANTA LARANJA ZERO 310ML        1      R$ 5.79
+1587   ENERGETICO MORANGO E PESSEGO BALY 2L         1     R$ 15.99
+265    MILHO PREDILECTA 170G                        1      R$ 5.59
+1892   BALA MENTOS RAINBOW 37,5G                    1      R$ 3.99
+1467   ENERGETICO ULTRA MONSTER 473ML               1     R$ 14.89
+82     AMENDOIM JAPONES DORI 75G                    1      R$ 6.49
+138    PICOLE MALTINE                               1      R$ 5.49
+1534   LASANHA QUATRO QUEIJOS FORNO DE MINAS ..     1     R$ 17.99
+1733   BALA FINI TUBES MORANGO 80G                  1      R$ 7.99
+1843   BALA FINI TUBES MORANGO AZEDINHO 27G         1      R$ 3.99
+1539   BALA FINI DENTADURAS 100G                    1      R$ 7.99
+1509   LASANHA BOLONHESA FORNO DE MINAS 600G        1     R$ 17.99
+----------------------------------------------------------------------
+
+VENDAS POR CATEGORIA
+----------------------------------------------------------------------
+Categoria                                  Qtd  Valor Total
+----------------------------------------------------------------------
+BEBIDA ALCÓLICA                             31    R$ 242.69
+BEBIDA NÃO ALCÓLICA                         11    R$ 128.99
+DOCES                                        7     R$ 37.13
+MERCEARIA                                    5     R$ 38.55
+FRIOS E CONGELADOS                           2     R$ 35.98
+SALGADOS E SNACKS                            1      R$ 6.49
+GELATOS                                      1      R$ 5.49
+----------------------------------------------------------------------
+
+Gerado em: 26/12/2026 04:55:11
+======================================================================

@@ -1,14 +1,14 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4826
+**Total de unidades vendidas:** 4829
 
-**Valor total vendido:** R$ 35986.52
+**Valor total vendido:** R$ 36001.59
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
-| DOCES | 1219 | R$ 5181.76 |
+| DOCES | 1222 | R$ 5196.83 |
 | BEBIDA NÃO ALCÓLICA | 1193 | R$ 11781.26 |
 | BEBIDA ALCÓLICA | 1013 | R$ 6645.75 |
 | MERCEARIA | 568 | R$ 4655.74 |
@@ -36,7 +36,7 @@
 | 132 | PACOQUITA SANTA HELENA 20G | 147 | R$ 233.93 |
 | 1464 | REFRIGERANTE COCA COLA ZERO  2L | 134 | R$ 1815.06 |
 | 1395 | CERVEJA HEINEKEN 350ML | 115 | R$ 852.25 |
-| 1400 | BALA DE GOMA FRUTAS DORI 32G | 93 | R$ 199.17 |
+| 1400 | BALA DE GOMA FRUTAS DORI 32G | 94 | R$ 201.36 |
 | 236 | BALA DE GOMA IOGURTE 32G | 65 | R$ 129.35 |
 | 190 | REFRIGERANTE COCA COLA ZERO 310ML | 61 | R$ 340.59 |
 | 55 | REFRIGERANTE COCA COLA 310ML | 58 | R$ 325.32 |
@@ -178,5 +178,6 @@
 | 2026-12-24 | 65 | R$ 533.35 |
 | 2026-12-25 | 58 | R$ 495.32 |
 | 2026-12-26 | 25 | R$ 201.95 |
+| 2026-12-27 | 3 | R$ 15.07 |
 
-*Última atualização: 26/12/2026 20:12:31*
+*Última atualização: 27/12/2026 00:09:11*

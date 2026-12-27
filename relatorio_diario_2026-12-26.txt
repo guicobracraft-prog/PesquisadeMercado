@@ -1,0 +1,45 @@
+======================================================================
+RELATÓRIO DIÁRIO DE VENDAS - 2026-12-26
+======================================================================
+
+Total de unidades vendidas: 25
+Valor total vendido: R$ 201.95
+
+VENDAS POR PRODUTO
+----------------------------------------------------------------------
+ID     Produto                                    Qtd  Valor Total
+----------------------------------------------------------------------
+1796   CERVEJA HEINEKEN 269ML                       4     R$ 29.16
+55     REFRIGERANTE COCA COLA 310ML                 2     R$ 11.58
+13     CHOCOLATE AO LEITE KITKAT NESTLE 41,5G       2     R$ 13.98
+1420   REFRIGERANTE COCA COLA 2L                    2     R$ 29.98
+1400   BALA DE GOMA FRUTAS DORI 32G                 2      R$ 4.38
+1773   MACARRAO CUP NOODLES CURRY 70G               1      R$ 7.99
+228    BEBIDA LACTEA CHOCOLATE PIRACANJUBA 20..     1      R$ 3.29
+1860   LEITE INTEGRAL TIROL 1L                      1      R$ 8.59
+1667   TORRONE COM AMENDOIM 70G                     1      R$ 4.89
+1348   WAFER BAUNILHA RANCHEIRO 78G                 1      R$ 3.89
+1385   REFRIGERANTE GUARANA ANTARCTICA 2L           1     R$ 14.99
+1637   MILHO PARA PIPOCA PREMIUM KICALDO 500G       1      R$ 5.99
+1877   REFRIGERANTE SPRITE 2L                       1     R$ 14.99
+1863   QUEIJO MUSSARELA FATIADO IMBAUBA 150G        1     R$ 10.99
+69     GATORADE LIMAO 500ML                         1      R$ 8.99
+1729   PAO DE QUEIJO PALIPIZZA SABOR EM QUEIJ..     1     R$ 10.29
+253    SALGADINHO TORCIDA CEBOLA 60G                1      R$ 3.99
+75     REFRIGERANTE GUARANA ANTARCTICA ZERO 1..     1     R$ 13.99
+----------------------------------------------------------------------
+
+VENDAS POR CATEGORIA
+----------------------------------------------------------------------
+Categoria                                  Qtd  Valor Total
+----------------------------------------------------------------------
+BEBIDA NÃO ALCÓLICA                          9     R$ 97.81
+DOCES                                        6     R$ 27.14
+BEBIDA ALCÓLICA                              4     R$ 29.16
+MERCEARIA                                    3     R$ 22.57
+FRIOS E CONGELADOS                           2     R$ 21.28
+SALGADOS E SNACKS                            1      R$ 3.99
+----------------------------------------------------------------------
+
+Gerado em: 27/12/2026 00:09:11
+======================================================================

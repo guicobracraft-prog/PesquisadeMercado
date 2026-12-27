@@ -1,15 +1,15 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4839
+**Total de unidades vendidas:** 4841
 
-**Valor total vendido:** R$ 36101.99
+**Valor total vendido:** R$ 36131.97
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
 | DOCES | 1225 | R$ 5208.20 |
-| BEBIDA NÃO ALCÓLICA | 1194 | R$ 11785.05 |
+| BEBIDA NÃO ALCÓLICA | 1196 | R$ 11815.03 |
 | BEBIDA ALCÓLICA | 1013 | R$ 6645.75 |
 | MERCEARIA | 572 | R$ 4720.60 |
 | SALGADOS E SNACKS | 242 | R$ 1616.53 |
@@ -32,7 +32,7 @@
 | 1511 | CERVEJA PURO MALTE AMSTEL 269ML | 311 | R$ 1483.39 |
 | 1397 | CERVEJA PURO MALTE AMSTEL LATA 350ML | 262 | R$ 1506.67 |
 | 1732 | PIRULITO IOGURTE DORI 11,2G | 207 | R$ 304.43 |
-| 1420 | REFRIGERANTE COCA COLA 2L | 159 | R$ 2165.61 |
+| 1420 | REFRIGERANTE COCA COLA 2L | 161 | R$ 2195.59 |
 | 132 | PACOQUITA SANTA HELENA 20G | 149 | R$ 237.31 |
 | 1464 | REFRIGERANTE COCA COLA ZERO  2L | 134 | R$ 1815.06 |
 | 1395 | CERVEJA HEINEKEN 350ML | 115 | R$ 852.25 |
@@ -178,6 +178,6 @@
 | 2026-12-24 | 65 | R$ 533.35 |
 | 2026-12-25 | 58 | R$ 495.32 |
 | 2026-12-26 | 25 | R$ 201.95 |
-| 2026-12-27 | 13 | R$ 115.47 |
+| 2026-12-27 | 15 | R$ 145.45 |
 
-*Última atualização: 27/12/2026 14:09:46*
+*Última atualização: 27/12/2026 18:38:40*

@@ -1,0 +1,50 @@
+======================================================================
+RELATÓRIO DIÁRIO DE VENDAS - 2026-12-27
+======================================================================
+
+Total de unidades vendidas: 26
+Valor total vendido: R$ 268.14
+
+VENDAS POR PRODUTO
+----------------------------------------------------------------------
+ID     Produto                                    Qtd  Valor Total
+----------------------------------------------------------------------
+1332   CREME DE AVELA NUTELLA 350G                  2     R$ 73.98
+132    PACOQUITA SANTA HELENA 20G                   2      R$ 3.38
+1420   REFRIGERANTE COCA COLA 2L                    2     R$ 29.98
+190    REFRIGERANTE COCA COLA ZERO 310ML            2     R$ 11.58
+1688   CERVEJA BRAHMA SEM ALCOOL 350ML              2     R$ 13.58
+1720   CERVEJA PURE GOLD STELLA ARTOIS 269ML        2     R$ 15.58
+1400   BALA DE GOMA FRUTAS DORI 32G                 1      R$ 2.19
+1667   TORRONE COM AMENDOIM 70G                     1      R$ 4.89
+1538   BALA FINI TUBES TWISTER 80G                  1      R$ 7.99
+1893   BALA FINI MORANGO SILVESTRE 80G              1      R$ 7.99
+298    BOMBOM DE SORVETE SABORES                    1     R$ 14.99
+1699   CAPPUCCINO SANTA CLARA 200G                  1     R$ 12.99
+1593   AGUA MINERAL NATURAL MARIZA 500ML            1      R$ 3.79
+1370   ACUCAR UNIAO 1KG                             1      R$ 9.99
+1362   SAL GROSSO FAVORITO 1KG                      1      R$ 4.89
+1891   SABONETE ERVA DOCE NIVEA 85G                 1      R$ 5.39
+1724   SALGADINHO PRESUNTO SKINY 60G                1      R$ 5.99
+1418   ISQUEIRO COLORIDO UN                         1      R$ 6.99
+1569   KETCHUP TRADICIONAL HELLMANNS 380G           1     R$ 17.99
+1700   TIRINHAS DE FRANGO AURORA 275G               1     R$ 13.99
+----------------------------------------------------------------------
+
+VENDAS POR CATEGORIA
+----------------------------------------------------------------------
+Categoria                                  Qtd  Valor Total
+----------------------------------------------------------------------
+DOCES                                        6     R$ 26.44
+MERCEARIA                                    6    R$ 119.84
+BEBIDA NÃO ALCÓLICA                          5     R$ 45.35
+BEBIDA ALCÓLICA                              4     R$ 29.16
+GELATOS                                      1     R$ 14.99
+HIGIENE E LIMPEZA                            1      R$ 5.39
+SALGADOS E SNACKS                            1      R$ 5.99
+DESCARTÁVEIS E UTILIDADES                    1      R$ 6.99
+FRIOS E CONGELADOS                           1     R$ 13.99
+----------------------------------------------------------------------
+
+Gerado em: 28/12/2026 05:57:18
+======================================================================

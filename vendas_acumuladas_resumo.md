@@ -1,23 +1,23 @@
 # 📊 Resumo de Vendas Acumuladas
 
-**Total de unidades vendidas:** 4841
+**Total de unidades vendidas:** 4852
 
-**Valor total vendido:** R$ 36131.97
+**Valor total vendido:** R$ 36254.66
 
 ## 🏷️ Vendas por Categoria
 
 | Categoria | Quantidade | Valor Total |
 |-----------|-----------:|------------:|
 | DOCES | 1225 | R$ 5208.20 |
-| BEBIDA NÃO ALCÓLICA | 1196 | R$ 11815.03 |
-| BEBIDA ALCÓLICA | 1013 | R$ 6645.75 |
-| MERCEARIA | 572 | R$ 4720.60 |
-| SALGADOS E SNACKS | 242 | R$ 1616.53 |
+| BEBIDA NÃO ALCÓLICA | 1198 | R$ 11826.61 |
+| BEBIDA ALCÓLICA | 1017 | R$ 6674.91 |
+| MERCEARIA | 574 | R$ 4775.58 |
+| SALGADOS E SNACKS | 243 | R$ 1622.52 |
 | HIGIENE E LIMPEZA | 148 | R$ 1594.10 |
-| FRIOS E CONGELADOS | 133 | R$ 1773.51 |
+| FRIOS E CONGELADOS | 134 | R$ 1787.50 |
 | GELATOS | 120 | R$ 938.80 |
 | LINHA FIT | 45 | R$ 158.44 |
-| DESCARTÁVEIS E UTILIDADES | 40 | R$ 275.10 |
+| DESCARTÁVEIS E UTILIDADES | 41 | R$ 282.09 |
 | ARTESANAIS | 34 | R$ 347.16 |
 | FRIOS E LATICINIOS | 26 | R$ 279.68 |
 | MATERIAIS ELETRONICOS | 21 | R$ 321.79 |
@@ -38,7 +38,7 @@
 | 1395 | CERVEJA HEINEKEN 350ML | 115 | R$ 852.25 |
 | 1400 | BALA DE GOMA FRUTAS DORI 32G | 94 | R$ 201.36 |
 | 236 | BALA DE GOMA IOGURTE 32G | 65 | R$ 129.35 |
-| 190 | REFRIGERANTE COCA COLA ZERO 310ML | 61 | R$ 340.59 |
+| 190 | REFRIGERANTE COCA COLA ZERO 310ML | 63 | R$ 352.17 |
 | 55 | REFRIGERANTE COCA COLA 310ML | 58 | R$ 325.32 |
 | 1385 | REFRIGERANTE GUARANA ANTARCTICA 2L | 57 | R$ 740.93 |
 | 1406 | REFRIGERANTE GUARANA ANTARCTICA ZERO 2L | 53 | R$ 686.47 |
@@ -178,6 +178,6 @@
 | 2026-12-24 | 65 | R$ 533.35 |
 | 2026-12-25 | 58 | R$ 495.32 |
 | 2026-12-26 | 25 | R$ 201.95 |
-| 2026-12-27 | 15 | R$ 145.45 |
+| 2026-12-27 | 26 | R$ 268.14 |
 
-*Última atualização: 27/12/2026 18:38:40*
+*Última atualização: 27/12/2026 22:46:20*
